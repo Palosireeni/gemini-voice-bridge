@@ -1,0 +1,7 @@
+quart
+google-genai
+httpx
+audioop-lts
+numpy
+python-dotenv
+twilio
